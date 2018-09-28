@@ -1,0 +1,392 @@
+src/controller/Controller.java:25:	Avoid modifiers which are implied by the context
+src/controller/Controller.java:30:	Avoid modifiers which are implied by the context
+src/controller/Controller.java:36:	A method/constructor should not explicitly throw java.lang.Exception
+src/controller/Controller.java:36:	Avoid modifiers which are implied by the context
+src/controller/Controller.java:41:	Avoid modifiers which are implied by the context
+src/controller/Controller.java:46:	Avoid modifiers which are implied by the context
+src/controller/Controller.java:51:	Avoid modifiers which are implied by the context
+src/controller/Controller.java:56:	Avoid modifiers which are implied by the context
+src/controller/Controller.java:61:	Avoid modifiers which are implied by the context
+src/controller/Controller.java:66:	Avoid modifiers which are implied by the context
+src/controller/Controller.java:72:	Avoid modifiers which are implied by the context
+src/controller/ControllerImpl.java:25:	Avoid unused imports such as 'model.model'
+src/controller/ControllerImpl.java:33:	Private field 'mapSpecial' could be made final; it is only initialized in the declaration or constructor.
+src/controller/ControllerImpl.java:37:	Private field 'listOfDice' could be made final; it is only initialized in the declaration or constructor.
+src/controller/ControllerImpl.java:39:	Private field 'PawnsList' could be made final; it is only initialized in the declaration or constructor.
+src/controller/ControllerImpl.java:39:	Variables should start with a lowercase character, 'PawnsList' starts with uppercase character.
+src/controller/ControllerImpl.java:40:	Variables should start with a lowercase character, 'CharacterList' starts with uppercase character.
+src/controller/ControllerImpl.java:41:	Perhaps 'data' could be replaced by a local variable.
+src/controller/ControllerImpl.java:42:	Perhaps 'numCell' could be replaced by a local variable.
+src/controller/ControllerImpl.java:46:	Variables should start with a lowercase character, 'Newcoordinate' starts with uppercase character.
+src/controller/ControllerImpl.java:47:	Private field 'viewGeneral' could be made final; it is only initialized in the declaration or constructor.
+src/controller/ControllerImpl.java:52:	Parameter 'viewGeneral' is not assigned and could be declared final
+src/controller/ControllerImpl.java:73:	Local variable 'newPos' could be declared final
+src/controller/ControllerImpl.java:77:	Local variable 'pos' could be declared final
+src/controller/ControllerImpl.java:112:	Parameter 'Character' is not assigned and could be declared final
+src/controller/ControllerImpl.java:112:	Parameter 'diceList' is not assigned and could be declared final
+src/controller/ControllerImpl.java:112:	Parameter 'difficulty' is not assigned and could be declared final
+src/controller/ControllerImpl.java:112:	Parameter 'dimension' is not assigned and could be declared final
+src/controller/ControllerImpl.java:112:	Parameter 'faceList' is not assigned and could be declared final
+src/controller/ControllerImpl.java:112:	Variables should start with a lowercase character, 'Character' starts with uppercase character.
+src/controller/ControllerImpl.java:133:	A method/constructor should not explicitly throw java.lang.Exception
+src/controller/ControllerImpl.java:140:	Parameter 'coordinate' is not assigned and could be declared final
+src/controller/ControllerImpl.java:144:	Parameter 'pos' is not assigned and could be declared final
+src/controller/ControllerImpl.java:148:	Method names should not start with capital letters
+src/controller/ControllerImpl.java:150:	Local variable 'diceBuilder' could be declared final
+src/controller/ControllerImpl.java:154:	Switch statements should have a default label
+src/controller/ControllerImpl.java:177:	Method names should not start with capital letters
+src/controller/ControllerImpl.java:197:	Local variable 'list' could be declared final
+src/controller/ControllerImpl.java:202:	Method names should not start with capital letters
+src/controller/ControllerImpl.java:216:	Parameter 'view' is not assigned and could be declared final
+src/controller/Main.java:15:	Avoid unused constructor parameters such as 'view'.
+src/controller/Main.java:15:	Document empty constructor
+src/controller/Setting.java:9:	Avoid modifiers which are implied by the context
+src/controller/Setting.java:14:	Avoid modifiers which are implied by the context
+src/controller/SettingImpl.java:7:	Variables that are final and static should be all capitals, 'Start' is not all capitals.
+src/controller/TestDice.java:16:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/controller/TestDice.java:22:	Local variable 'view' could be declared final
+src/controller/TestDice.java:23:	Avoid unused local variables such as 'controller'.
+src/controller/TestDice.java:23:	Local variable 'controller' could be declared final
+src/controller/TestDice.java:24:	Local variable 'diceList' could be declared final
+src/controller/TestDice.java:25:	Local variable 'faceList' could be declared final
+src/controller/TestDice.java:26:	Local variable 'Character' could be declared final
+src/controller/TestDice.java:26:	Variables should start with a lowercase character, 'Character' starts with uppercase character.
+src/controller/TestDice.java:27:	Local variable 'per' could be declared final
+src/controller/TestDice.java:28:	Local variable 'difficulty' could be declared final
+src/controller/TestDice.java:29:	Avoid unused local variables such as 'dimension'.
+src/controller/TestDice.java:29:	Local variable 'dimension' could be declared final
+src/controller/TestDice.java:30:	Local variable 'stage' could be declared final
+src/model/board/AbstractObject.java:21:	Parameter 'max' is not assigned and could be declared final
+src/model/board/AbstractObject.java:21:	Parameter 'min' is not assigned and could be declared final
+src/model/board/Snake.java:3:	Avoid unused imports such as 'enumeration'
+src/model/board/Stair.java:3:	Avoid unused imports such as 'enumeration'
+src/model/board/TableBuilder.java:13:	Avoid modifiers which are implied by the context
+src/model/board/TableBuilder.java:20:	Avoid modifiers which are implied by the context
+src/model/board/TableBuilder.java:25:	Avoid modifiers which are implied by the context
+src/model/board/TableBuilder.java:30:	Avoid modifiers which are implied by the context
+src/model/board/TableBuilderImpl.java:14:	Perhaps 'tableHeight' could be replaced by a local variable.
+src/model/board/TableBuilderImpl.java:15:	Perhaps 'tableWidth' could be replaced by a local variable.
+src/model/board/TableBuilderImpl.java:16:	Perhaps 'difficulty' could be replaced by a local variable.
+src/model/board/TableBuilderImpl.java:20:	Perhaps 'snake' could be replaced by a local variable.
+src/model/board/TableBuilderImpl.java:21:	Perhaps 'stair' could be replaced by a local variable.
+src/model/board/TableBuilderImpl.java:22:	Private field 'snakes' could be made final; it is only initialized in the declaration or constructor.
+src/model/board/TableBuilderImpl.java:23:	Private field 'stairs' could be made final; it is only initialized in the declaration or constructor.
+src/model/board/TableBuilderImpl.java:24:	Private field 'jump' could be made final; it is only initialized in the declaration or constructor.
+src/model/board/TableBuilderImpl.java:35:	Switch statements should have a default label
+src/model/board/TableBuilderImpl.java:70:	Local variable 'erasedList' could be declared final
+src/model/board/UpsideDown.java:3:	Avoid unused imports such as 'enumeration'
+src/model/board/UpsideDownImpl.java:40:	Local variable 's' could be declared final
+src/model/board/UpsideDownImpl.java:41:	Consider simply returning the value vs storing it in local variable 's'
+src/model/converter/Converter.java:12:	Avoid modifiers which are implied by the context
+src/model/converter/Converter.java:19:	Avoid modifiers which are implied by the context
+src/model/converter/ConverterStrategy.java:12:	Avoid modifiers which are implied by the context
+src/model/converter/ConverterStrategy.java:19:	Avoid modifiers which are implied by the context
+src/model/converter/ConverterView.java:9:	Avoid modifiers which are implied by the context
+src/model/converter/ConverterViewImpl.java:13:	Parameter 'height' is not assigned and could be declared final
+src/model/converter/Even.java:13:	Parameter 'coordinate' is not assigned and could be declared final
+src/model/converter/Even.java:19:	Parameter 'num' is not assigned and could be declared final
+src/model/converter/Odd.java:13:	Parameter 'coordinate' is not assigned and could be declared final
+src/model/converter/Odd.java:18:	Parameter 'num' is not assigned and could be declared final
+src/model/data/Data.java:12:	Avoid modifiers which are implied by the context
+src/model/data/Data.java:17:	Avoid modifiers which are implied by the context
+src/model/data/DataImpl.java:9:	Private field 'diceList' could be made final; it is only initialized in the declaration or constructor.
+src/model/data/DataImpl.java:10:	Private field 'lastNumber' could be made final; it is only initialized in the declaration or constructor.
+src/model/data/DataImpl.java:14:	Variables that are final and static should be all capitals, 'diceError' is not all capitals.
+src/model/data/DataImpl.java:15:	Variables that are final and static should be all capitals, 'cellError' is not all capitals.
+src/model/dice/Dice.java:9:	Avoid modifiers which are implied by the context
+src/model/dice/Dice.java:15:	Avoid modifiers which are implied by the context
+src/model/dice/Dice.java:21:	Avoid modifiers which are implied by the context
+src/model/dice/Dice.java:27:	Avoid modifiers which are implied by the context
+src/model/dice/ListDiceImpl.java:36:	Parameter 'number' is not assigned and could be declared final
+src/model/dice/MultifaceDice.java:14:	Variables that are final and static should be all capitals, 'minError' is not all capitals.
+src/model/dice/MultifaceDice.java:15:	Variables that are final and static should be all capitals, 'maxError' is not all capitals.
+src/model/dice/MultifaceDice.java:37:	Parameter 'number' is not assigned and could be declared final
+src/model/dice/SpecialAbstract.java:10:	Variables should start with a lowercase character, 'Special' starts with uppercase character.
+src/model/dice/SpecialAbstract.java:19:	Parameter 'number' is not assigned and could be declared final
+src/model/dice/SpecialAbstract.java:32:	Parameter 'number' is not assigned and could be declared final
+src/model/dice/SpecialAbstract.java:64:	Parameter 'number' is not assigned and could be declared final
+src/model/dice/SpecialDice.java:12:	Variables that are final and static should be all capitals, 'keyError' is not all capitals.
+src/model/dice/SpecialDice.java:13:	Variables that are final and static should be all capitals, 'valueError' is not all capitals.
+src/model/dice/SpecialDice.java:15:	Parameter 'dice' is not assigned and could be declared final
+src/model/dice/SpecialDice.java:15:	Parameter 'map' is not assigned and could be declared final
+src/model/dice/SpecialDice.java:33:	Local variable 'number' could be declared final
+src/model/model/Model.java:12:	Avoid modifiers which are implied by the context
+src/model/model/Model.java:19:	Avoid modifiers which are implied by the context
+src/model/movements/Movements.java:11:	Avoid modifiers which are implied by the context
+src/model/movements/Movements.java:18:	Avoid modifiers which are implied by the context
+src/model/movements/MovementsImpl.java:8:	Perhaps 'finalPosition' could be replaced by a local variable.
+src/model/movements/MovementsImpl.java:10:	Variables that are final and static should be all capitals, 'Start' is not all capitals.
+src/model/movements/MovementsImpl.java:44:	Avoid unnecessary if..then..else statements when returning booleans
+src/model/pawns/Pawns.java:8:	Avoid modifiers which are implied by the context
+src/model/pawns/Pawns.java:14:	Avoid modifiers which are implied by the context
+src/model/test/TestModel.java:29:	JUnit 4 tests that execute tests should use the @Test annotation
+src/model/test/TestModel.java:34:	Local variable 'map' could be declared final
+src/model/test/TestModel.java:38:	Local variable 'diceList' could be declared final
+src/model/test/TestModel.java:44:	Local variable 'cellNumber' could be declared final
+src/model/test/TestModel.java:45:	Local variable 'data' could be declared final
+src/model/test/TestModel.java:53:	JUnit 4 tests that execute tests should use the @Test annotation
+src/model/test/TestModel.java:57:	Local variable 'table' could be declared final
+src/model/test/TestModel.java:64:	JUnit 4 tests that execute tests should use the @Test annotation
+src/model/test/TestModel.java:68:	Local variable 'converter' could be declared final
+src/model/test/TestModel.java:69:	Local variable 'coordinate' could be declared final
+src/model/test/TestModel.java:70:	Local variable 'num' could be declared final
+src/model/test/TestModel.java:74:	Local variable 'cview' could be declared final
+src/model/test/TestModel.java:79:	JUnit 4 tests that execute tests should use the @Test annotation
+src/model/test/TestModel.java:85:	Local variable 'map' could be declared final
+src/model/test/TestModel.java:89:	Local variable 'diceList' could be declared final
+src/model/test/TestModel.java:93:	Local variable 'data' could be declared final
+src/model/test/TestModel.java:94:	Local variable 'model' could be declared final
+src/model/test/TestModel.java:95:	Local variable 'p' could be declared final
+src/model/test/TestModel.java:99:	Use assertTrue(x)/assertFalse(x) instead of assertEquals(true, x)/assertEquals(false, x) or assertEquals(Boolean.TRUE, x)/assertEquals(Boolean.FALSE, x).
+src/utilities/Coordinate.java:8:	Parameter 'x' is not assigned and could be declared final
+src/utilities/Coordinate.java:8:	Parameter 'y' is not assigned and could be declared final
+src/utilities/Coordinate.java:31:	Parameter 'obj' is not assigned and could be declared final
+src/utilities/Coordinate.java:32:	Avoid using if statements without curly braces
+src/utilities/Coordinate.java:34:	Avoid using if statements without curly braces
+src/utilities/Coordinate.java:36:	Avoid using if statements without curly braces
+src/utilities/Coordinate.java:38:	Local variable 'other' could be declared final
+src/utilities/Coordinate.java:39:	Avoid using if statements without curly braces
+src/utilities/Coordinate.java:41:	Avoid unnecessary if..then..else statements when returning booleans
+src/utilities/Coordinate.java:41:	Avoid using if statements without curly braces
+src/utilities/dice/DiceImage.java:11:	Avoid modifiers which are implied by the context
+src/utilities/dice/DiceImage.java:16:	Avoid modifiers which are implied by the context
+src/utilities/dice/DiceImageImpl.java:9:	Variables that are final and static should be all capitals, 'Default' is not all capitals.
+src/utilities/dice/DiceImageImpl.java:20:	Parameter 'num' is not assigned and could be declared final
+src/utilities/dice/DiceMapImpl.java:7:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/utilities/dice/DiceMapImpl.java:9:	Possible unsafe assignment to a non-final static field in a constructor.
+src/utilities/dice/DiceMapImpl.java:10:	Variables that are final and static should be all capitals, 'Start' is not all capitals.
+src/utilities/dice/DiceMapImpl.java:11:	Variables that are final and static should be all capitals, 'End' is not all capitals.
+src/utilities/dice/DiceMapImpl.java:12:	Variables that are final and static should be all capitals, 'Dice' is not all capitals.
+src/utilities/dice/Test.java:4:	Avoid unused imports such as 'java.io.File'
+src/utilities/dice/Test.java:7:	Avoid unused imports such as 'javafx.geometry.Insets'
+src/utilities/dice/Test.java:8:	Avoid unused imports such as 'javafx.geometry.Pos'
+src/utilities/dice/Test.java:12:	Avoid unused imports such as 'javafx.scene.image.Image'
+src/utilities/dice/Test.java:14:	Avoid unused imports such as 'javafx.scene.image.ImageViewBuilder'
+src/utilities/dice/Test.java:15:	Avoid unused imports such as 'javafx.scene.layout.GridPane'
+src/utilities/dice/Test.java:16:	Avoid unused imports such as 'javafx.scene.paint.Color'
+src/utilities/dice/Test.java:17:	Avoid unused imports such as 'javafx.scene.text.Text'
+src/utilities/dice/Test.java:18:	Avoid unused imports such as 'javafx.stage.Stage'
+src/utilities/dice/Test.java:20:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/utilities/dice/Test.java:24:	Parameter 'args' is not assigned and could be declared final
+src/utilities/dice/Test.java:26:	Avoid unused local variables such as 'panel'.
+src/utilities/dice/Test.java:26:	Local variable 'panel' could be declared final
+src/utilities/dice/Test.java:27:	Local variable 'root' could be declared final
+src/utilities/dice/Test.java:28:	Local variable 'ImageDice' could be declared final
+src/utilities/dice/Test.java:28:	Variables should start with a lowercase character, 'ImageDice' starts with uppercase character.
+src/utilities/dice/Test.java:29:	Local variable 'imageView' could be declared final
+src/utilities/dice/Test.java:31:	Local variable 'myGroup' could be declared final
+src/utilities/dice/Test.java:36:	Avoid unused local variables such as 'scene'.
+src/utilities/dice/Test.java:36:	Local variable 'scene' could be declared final
+src/utilities/dice/Test2.java:5:	Avoid unused imports such as 'javafx.embed.swing.JFXPanel'
+src/utilities/dice/Test2.java:9:	Avoid unused imports such as 'javafx.scene.image.Image'
+src/utilities/dice/Test2.java:11:	Avoid unused imports such as 'javafx.scene.image.ImageViewBuilder'
+src/utilities/dice/Test2.java:18:	Parameter 'args' is not assigned and could be declared final
+src/utilities/dice/Test2.java:23:	Parameter 'primaryStage' is not assigned and could be declared final
+src/utilities/dice/Test2.java:26:	Local variable 'root' could be declared final
+src/utilities/dice/Test2.java:27:	Local variable 'ImageDice' could be declared final
+src/utilities/dice/Test2.java:27:	Variables should start with a lowercase character, 'ImageDice' starts with uppercase character.
+src/utilities/dice/Test2.java:28:	Local variable 'ImageDice2' could be declared final
+src/utilities/dice/Test2.java:28:	Variables should start with a lowercase character, 'ImageDice2' starts with uppercase character.
+src/utilities/dice/Test2.java:33:	Local variable 'imageView' could be declared final
+src/utilities/dice/Test2.java:34:	Local variable 'imageView2' could be declared final
+src/utilities/dice/Test2.java:36:	Local variable 'myGroup' could be declared final
+src/utilities/dice/Test2.java:40:	Local variable 'group2' could be declared final
+src/utilities/pawn/PawnMapImpl.java:8:	Private field 'pawnMap' could be made final; it is only initialized in the declaration or constructor.
+src/utilities/pawn/PawnMapImpl.java:9:	Variables that are final and static should be all capitals, 'Pawn' is not all capitals.
+src/utilities/pawn/PawnView.java:12:	Avoid modifiers which are implied by the context
+src/utilities/pawn/PawnView.java:17:	Avoid modifiers which are implied by the context
+src/utilities/pawn/PawnViewImp.java:11:	Variables that are final and static should be all capitals, 'Default' is not all capitals.
+src/utilities/pawn/PawnViewImp.java:12:	Private field 'pawnMap' could be made final; it is only initialized in the declaration or constructor.
+src/utilities/pawn/PawnViewImp.java:22:	Parameter 'num' is not assigned and could be declared final
+src/utilities/pawn/Test.java:4:	Avoid unused imports such as 'java.io.File'
+src/utilities/pawn/Test.java:7:	Avoid unused imports such as 'javafx.geometry.Insets'
+src/utilities/pawn/Test.java:8:	Avoid unused imports such as 'javafx.geometry.Pos'
+src/utilities/pawn/Test.java:12:	Avoid unused imports such as 'javafx.scene.image.Image'
+src/utilities/pawn/Test.java:14:	Avoid unused imports such as 'javafx.scene.image.ImageViewBuilder'
+src/utilities/pawn/Test.java:15:	Avoid unused imports such as 'javafx.scene.layout.GridPane'
+src/utilities/pawn/Test.java:16:	Avoid unused imports such as 'javafx.scene.paint.Color'
+src/utilities/pawn/Test.java:17:	Avoid unused imports such as 'javafx.scene.text.Text'
+src/utilities/pawn/Test.java:18:	Avoid unused imports such as 'javafx.stage.Stage'
+src/utilities/pawn/Test.java:20:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/utilities/pawn/Test.java:24:	Parameter 'args' is not assigned and could be declared final
+src/utilities/pawn/Test.java:26:	Avoid unused local variables such as 'panel'.
+src/utilities/pawn/Test.java:26:	Local variable 'panel' could be declared final
+src/utilities/pawn/Test.java:27:	Local variable 'root' could be declared final
+src/utilities/pawn/Test.java:28:	Local variable 'ImagePawn' could be declared final
+src/utilities/pawn/Test.java:28:	Variables should start with a lowercase character, 'ImagePawn' starts with uppercase character.
+src/utilities/pawn/Test.java:29:	Local variable 'imageView' could be declared final
+src/utilities/pawn/Test.java:31:	Local variable 'myGroup' could be declared final
+src/utilities/pawn/Test.java:36:	Avoid unused local variables such as 'scene'.
+src/utilities/pawn/Test.java:36:	Local variable 'scene' could be declared final
+src/utilities/pawn/Test2.java:5:	Avoid unused imports such as 'javafx.embed.swing.JFXPanel'
+src/utilities/pawn/Test2.java:9:	Avoid unused imports such as 'javafx.scene.image.Image'
+src/utilities/pawn/Test2.java:11:	Avoid unused imports such as 'javafx.scene.image.ImageViewBuilder'
+src/utilities/pawn/Test2.java:18:	Parameter 'args' is not assigned and could be declared final
+src/utilities/pawn/Test2.java:23:	Parameter 'primaryStage' is not assigned and could be declared final
+src/utilities/pawn/Test2.java:26:	Local variable 'root' could be declared final
+src/utilities/pawn/Test2.java:27:	Local variable 'ImagePawn' could be declared final
+src/utilities/pawn/Test2.java:27:	Variables should start with a lowercase character, 'ImagePawn' starts with uppercase character.
+src/utilities/pawn/Test2.java:28:	Local variable 'ImagePawn2' could be declared final
+src/utilities/pawn/Test2.java:28:	Variables should start with a lowercase character, 'ImagePawn2' starts with uppercase character.
+src/utilities/pawn/Test2.java:33:	Local variable 'imageView' could be declared final
+src/utilities/pawn/Test2.java:34:	Local variable 'imageView2' could be declared final
+src/utilities/pawn/Test2.java:36:	Local variable 'myGroup' could be declared final
+src/utilities/pawn/Test2.java:40:	Local variable 'group2' could be declared final
+src/view/board/View.java:13:	Avoid modifiers which are implied by the context
+src/view/board/View.java:13:	Method names should not start with capital letters
+src/view/board/View.java:18:	Avoid modifiers which are implied by the context
+src/view/board/View.java:18:	Method names should not start with capital letters
+src/view/board/View.java:23:	Avoid modifiers which are implied by the context
+src/view/board/View.java:28:	Avoid modifiers which are implied by the context
+src/view/board/View.java:33:	Avoid modifiers which are implied by the context
+src/view/board/View.java:38:	Avoid modifiers which are implied by the context
+src/view/board/View.java:43:	Avoid modifiers which are implied by the context
+src/view/board/View.java:48:	Avoid modifiers which are implied by the context
+src/view/board/View.java:55:	Avoid modifiers which are implied by the context
+src/view/board/View.java:55:	Variables should start with a lowercase character, 'NewCoordinate' starts with uppercase character.
+src/view/board/ViewImpl.java:46:	Variables should start with a lowercase character, 'Ladder1' starts with uppercase character.
+src/view/board/ViewImpl.java:48:	Variables should start with a lowercase character, 'Ladder2' starts with uppercase character.
+src/view/board/ViewImpl.java:50:	Variables should start with a lowercase character, 'Ladder3' starts with uppercase character.
+src/view/board/ViewImpl.java:52:	Variables should start with a lowercase character, 'Ladder4' starts with uppercase character.
+src/view/board/ViewImpl.java:54:	Variables should start with a lowercase character, 'Ladder5' starts with uppercase character.
+src/view/board/ViewImpl.java:56:	Variables should start with a lowercase character, 'Ladder6' starts with uppercase character.
+src/view/board/ViewImpl.java:58:	Variables should start with a lowercase character, 'Ladder7' starts with uppercase character.
+src/view/board/ViewImpl.java:60:	Variables should start with a lowercase character, 'Ladder8' starts with uppercase character.
+src/view/board/ViewImpl.java:62:	Variables should start with a lowercase character, 'Ladder9' starts with uppercase character.
+src/view/board/ViewImpl.java:64:	Variables should start with a lowercase character, 'Ladder10' starts with uppercase character.
+src/view/board/ViewImpl.java:66:	Variables should start with a lowercase character, 'Ladder11' starts with uppercase character.
+src/view/board/ViewImpl.java:68:	Variables should start with a lowercase character, 'Ladder12' starts with uppercase character.
+src/view/board/ViewImpl.java:72:	Variables should start with a lowercase character, 'Snake1' starts with uppercase character.
+src/view/board/ViewImpl.java:74:	Variables should start with a lowercase character, 'Snake2' starts with uppercase character.
+src/view/board/ViewImpl.java:76:	Variables should start with a lowercase character, 'Snake3' starts with uppercase character.
+src/view/board/ViewImpl.java:78:	Variables should start with a lowercase character, 'Snake4' starts with uppercase character.
+src/view/board/ViewImpl.java:80:	Variables should start with a lowercase character, 'Snake5' starts with uppercase character.
+src/view/board/ViewImpl.java:82:	Variables should start with a lowercase character, 'Snake6' starts with uppercase character.
+src/view/board/ViewImpl.java:84:	Variables should start with a lowercase character, 'Snake7' starts with uppercase character.
+src/view/board/ViewImpl.java:86:	Variables should start with a lowercase character, 'Snake8' starts with uppercase character.
+src/view/board/ViewImpl.java:88:	Variables should start with a lowercase character, 'Snake9' starts with uppercase character.
+src/view/board/ViewImpl.java:90:	Variables should start with a lowercase character, 'Snake10' starts with uppercase character.
+src/view/board/ViewImpl.java:92:	Variables should start with a lowercase character, 'Snake11' starts with uppercase character.
+src/view/board/ViewImpl.java:94:	Variables should start with a lowercase character, 'Snake12' starts with uppercase character.
+src/view/board/ViewImpl.java:109:	Field restart has the same name as a method
+src/view/board/ViewImpl.java:111:	Field exit has the same name as a method
+src/view/board/ViewImpl.java:113:	Field end has the same name as a method
+src/view/board/ViewImpl.java:115:	Perhaps 'snakes' could be replaced by a local variable.
+src/view/board/ViewImpl.java:116:	Perhaps 'ladders' could be replaced by a local variable.
+src/view/board/ViewImpl.java:121:	Perhaps 'images' could be replaced by a local variable.
+src/view/board/ViewImpl.java:145:	Parameter 'location' is not assigned and could be declared final
+src/view/board/ViewImpl.java:145:	Parameter 'resources' is not assigned and could be declared final
+src/view/board/ViewImpl.java:188:	Parameter 'controller' is not assigned and could be declared final
+src/view/board/ViewImpl.java:201:	Switch statements should have a default label
+src/view/board/ViewImpl.java:256:	Switch statements should have a default label
+src/view/board/ViewImpl.java:315:	Switch statements should have a default label
+src/view/board/ViewImpl.java:349:	Parameter 'view' is not assigned and could be declared final
+src/view/board/ViewImpl.java:356:	Switch statements should have a default label
+src/view/board/ViewImpl.java:373:	Switch statements should have a default label
+src/view/board/ViewImpl.java:424:	Parameter 'NewCoordinate' is not assigned and could be declared final
+src/view/board/ViewImpl.java:424:	Parameter 'turn' is not assigned and could be declared final
+src/view/board/ViewImpl.java:424:	Variables should start with a lowercase character, 'NewCoordinate' starts with uppercase character.
+src/view/end/AbstractEnd.java:14:	Field exit has the same name as a method
+src/view/end/AbstractEnd.java:17:	Field restart has the same name as a method
+src/view/end/AbstractEnd.java:23:	Parameter 'location' is not assigned and could be declared final
+src/view/end/AbstractEnd.java:23:	Parameter 'resources' is not assigned and could be declared final
+src/view/end/AbstractEnd.java:36:	Parameter 'view' is not assigned and could be declared final
+src/view/end/EndGui.java:12:	Avoid modifiers which are implied by the context
+src/view/end/EndGui.java:17:	Avoid modifiers which are implied by the context
+src/view/end/EndGui.java:22:	Avoid modifiers which are implied by the context
+src/view/start/Gui.java:22:	Avoid unused imports such as 'enumeration'
+src/view/start/Gui.java:26:	Use explicit scoping instead of the default package private level
+src/view/start/Gui.java:27:	Use explicit scoping instead of the default package private level
+src/view/start/Gui.java:28:	Use explicit scoping instead of the default package private level
+src/view/start/Gui.java:29:	Use explicit scoping instead of the default package private level
+src/view/start/Gui.java:30:	Use explicit scoping instead of the default package private level
+src/view/start/Gui.java:31:	Use explicit scoping instead of the default package private level
+src/view/start/Gui.java:32:	Use explicit scoping instead of the default package private level
+src/view/start/Gui.java:33:	Use explicit scoping instead of the default package private level
+src/view/start/Gui.java:34:	Use explicit scoping instead of the default package private level
+src/view/start/Gui.java:35:	Use explicit scoping instead of the default package private level
+src/view/start/Gui.java:35:	Variables should start with a lowercase character, 'TextList' starts with uppercase character.
+src/view/start/Gui.java:36:	Use explicit scoping instead of the default package private level
+src/view/start/Gui.java:36:	Variables should start with a lowercase character, 'PawnList' starts with uppercase character.
+src/view/start/Gui.java:37:	Use explicit scoping instead of the default package private level
+src/view/start/Gui.java:37:	Variables should start with a lowercase character, 'DiceList' starts with uppercase character.
+src/view/start/Gui.java:40:	Variables should start with a lowercase character, 'Text1' starts with uppercase character.
+src/view/start/Gui.java:42:	Variables should start with a lowercase character, 'TextP1' starts with uppercase character.
+src/view/start/Gui.java:44:	Variables should start with a lowercase character, 'TextP2' starts with uppercase character.
+src/view/start/Gui.java:46:	Variables should start with a lowercase character, 'TextP3' starts with uppercase character.
+src/view/start/Gui.java:48:	Variables should start with a lowercase character, 'TextP4' starts with uppercase character.
+src/view/start/Gui.java:50:	Variables should start with a lowercase character, 'PawnSelection' starts with uppercase character.
+src/view/start/Gui.java:52:	Variables should start with a lowercase character, 'DiceSelection' starts with uppercase character.
+src/view/start/Gui.java:54:	Variables should start with a lowercase character, 'TextDifficulty' starts with uppercase character.
+src/view/start/Gui.java:56:	Variables should start with a lowercase character, 'TextDimension' starts with uppercase character.
+src/view/start/Gui.java:58:	Variables should start with a lowercase character, 'Logo' starts with uppercase character.
+src/view/start/Gui.java:60:	Variables should start with a lowercase character, 'GoToPlayerSelect' starts with uppercase character.
+src/view/start/Gui.java:64:	Field Exit has the same name as a method
+src/view/start/Gui.java:64:	Variables should start with a lowercase character, 'Exit' starts with uppercase character.
+src/view/start/Gui.java:66:	Field Back has the same name as a method
+src/view/start/Gui.java:66:	Variables should start with a lowercase character, 'Back' starts with uppercase character.
+src/view/start/Gui.java:68:	Variables should start with a lowercase character, 'GoToDiceSelect' starts with uppercase character.
+src/view/start/Gui.java:70:	Field Update has the same name as a method
+src/view/start/Gui.java:70:	Variables should start with a lowercase character, 'Update' starts with uppercase character.
+src/view/start/Gui.java:72:	Field Update1 has the same name as a method
+src/view/start/Gui.java:72:	Variables should start with a lowercase character, 'Update1' starts with uppercase character.
+src/view/start/Gui.java:74:	Field StartGame has the same name as a method
+src/view/start/Gui.java:74:	Variables should start with a lowercase character, 'StartGame' starts with uppercase character.
+src/view/start/Gui.java:76:	Variables should start with a lowercase character, 'PawnP1' starts with uppercase character.
+src/view/start/Gui.java:78:	Variables should start with a lowercase character, 'PawnP2' starts with uppercase character.
+src/view/start/Gui.java:80:	Variables should start with a lowercase character, 'PawnP3' starts with uppercase character.
+src/view/start/Gui.java:82:	Variables should start with a lowercase character, 'PawnP4' starts with uppercase character.
+src/view/start/Gui.java:84:	Variables should start with a lowercase character, 'DiceNumber' starts with uppercase character.
+src/view/start/Gui.java:86:	Variables should start with a lowercase character, 'Difficulty' starts with uppercase character.
+src/view/start/Gui.java:88:	Variables should start with a lowercase character, 'Dimension' starts with uppercase character.
+src/view/start/Gui.java:90:	Variables should start with a lowercase character, 'Dice1' starts with uppercase character.
+src/view/start/Gui.java:92:	Variables should start with a lowercase character, 'Dice2' starts with uppercase character.
+src/view/start/Gui.java:94:	Variables should start with a lowercase character, 'Dice3' starts with uppercase character.
+src/view/start/Gui.java:96:	Variables should start with a lowercase character, 'FaceN1' starts with uppercase character.
+src/view/start/Gui.java:98:	Variables should start with a lowercase character, 'FaceN2' starts with uppercase character.
+src/view/start/Gui.java:100:	Variables should start with a lowercase character, 'FaceN3' starts with uppercase character.
+src/view/start/Gui.java:109:	Method names should not start with capital letters
+src/view/start/Gui.java:112:	Switch statements should have a default label
+src/view/start/Gui.java:144:	Method names should not start with capital letters
+src/view/start/Gui.java:147:	Method names should not start with capital letters
+src/view/start/Gui.java:155:	Switch statements should have a default label
+src/view/start/Gui.java:172:	Method names should not start with capital letters
+src/view/start/Gui.java:173:	Local variable 'typeDice1' could be declared final
+src/view/start/Gui.java:174:	Local variable 'typeDice2' could be declared final
+src/view/start/Gui.java:175:	Local variable 'typeDice3' could be declared final
+src/view/start/Gui.java:196:	Method names should not start with capital letters
+src/view/start/Gui.java:238:	Method names should not start with capital letters
+src/view/start/Gui.java:242:	Switch statements should have a default label
+src/view/start/Gui.java:265:	Method names should not start with capital letters
+src/view/start/Gui.java:267:	Switch statements should have a default label
+src/view/start/Gui.java:292:	Parameter 'face' is not assigned and could be declared final
+src/view/start/Gui.java:299:	Avoid unused private methods such as 'close()'.
+src/view/start/Gui.java:300:	Local variable 'stage' could be declared final
+src/view/start/Gui.java:309:	Parameter 'view' is not assigned and could be declared final
+src/view/start/Gui.java:314:	Parameter 'location' is not assigned and could be declared final
+src/view/start/Gui.java:314:	Parameter 'resources' is not assigned and could be declared final
+src/view/start/GuiImpl.java:11:	Parameter 'args' is not assigned and could be declared final
+src/view/start/GuiImpl.java:16:	Parameter 'primaryStage' is not assigned and could be declared final
+src/view/start/GuiImpl.java:17:	Local variable 'root' could be declared final
+src/view/start/Menu.java:13:	Avoid modifiers which are implied by the context
+src/view/start/Menu.java:13:	Method names should not start with capital letters
+src/view/start/Menu.java:17:	Avoid modifiers which are implied by the context
+src/view/start/Menu.java:17:	Method names should not start with capital letters
+src/view/start/Menu.java:21:	Avoid modifiers which are implied by the context
+src/view/start/Menu.java:21:	Method names should not start with capital letters
+src/view/start/Menu.java:25:	Avoid modifiers which are implied by the context
+src/view/start/Menu.java:25:	Method names should not start with capital letters
+src/view/start/Menu.java:29:	Avoid modifiers which are implied by the context
+src/view/start/Menu.java:29:	Method names should not start with capital letters
+src/view/start/Menu.java:33:	Avoid modifiers which are implied by the context
+src/view/start/Menu.java:33:	Method names should not start with capital letters
+src/view/start/Menu.java:37:	Avoid modifiers which are implied by the context
+src/view/start/Menu.java:37:	Method names should not start with capital letters
+src/view/start/Menu.java:42:	Avoid modifiers which are implied by the context
+src/view/view/View.java:37:	Avoid modifiers which are implied by the context
+src/view/view/View.java:43:	Avoid modifiers which are implied by the context
+src/view/view/View.java:50:	Avoid modifiers which are implied by the context
+src/view/view/ViewGuiImpl.java:36:	Field end has the same name as a method
+src/view/view/ViewGuiImpl.java:49:	Parameter 'stage' is not assigned and could be declared final
+src/view/view/ViewGuiImpl.java:56:	Parameter 'controller' is not assigned and could be declared final
+src/view/view/ViewGuiImpl.java:150:	Parameter 'character' is not assigned and could be declared final
